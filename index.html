@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPS Walker - Privacy Policy</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #1976d2;
+            border-bottom: 2px solid #1976d2;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #1976d2;
+            margin-top: 30px;
+        }
+        .language-toggle {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .language-toggle button {
+            background: #1976d2;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .language-toggle button.active {
+            background: #0d47a1;
+        }
+        .content {
+            display: none;
+        }
+        .content.active {
+            display: block;
+        }
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+        ul {
+            padding-left: 25px;
+        }
+        li {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="language-toggle">
+        <button onclick="showLanguage('en')" id="btn-en" class="active">English</button>
+        <button onclick="showLanguage('zh')" id="btn-zh">繁體中文</button>
+    </div>
+
+    <!-- English Version -->
+    <div id="content-en" class="content active">
+        <h1>Privacy Policy for GPS Walker</h1>
+        <p><strong>Last Updated:</strong> January 5, 2026</p>
+
+        <h2>1. Overview</h2>
+        <p>GPS Walker ("the App") is a GPS location simulation tool designed for development and testing purposes. This privacy policy explains how we handle user data.</p>
+
+        <h2>2. Data Collection</h2>
+        <p><strong>We do NOT collect, store, or transmit any personal data.</strong></p>
+        <p>The App accesses the following device permissions for functionality purposes only:</p>
+        <ul>
+            <li><strong>Location Permission (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION):</strong> Required to display your real device location on the map and simulate GPS locations.</li>
+            <li><strong>Mock Location Permission (ACCESS_MOCK_LOCATION):</strong> Required to provide simulated GPS coordinates to other apps (requires developer mode enabled on device).</li>
+            <li><strong>Foreground Service Permission:</strong> Required to keep GPS simulation running in the background.</li>
+            <li><strong>Billing Permission:</strong> Required for optional in-app donations via Google Play Billing.</li>
+        </ul>
+
+        <h2>3. Data Usage</h2>
+        <p>All location data is processed locally on your device only:</p>
+        <ul>
+            <li>Real GPS location is displayed on the map for reference</li>
+            <li>Simulated GPS coordinates are provided to the Android system's mock location provider</li>
+            <li>Bookmark locations are stored locally in the app's private storage</li>
+            <li><strong>No data is uploaded to any server or third party</strong></li>
+        </ul>
+
+        <h2>4. Google Play Billing</h2>
+        <p>The App offers optional donation options via Google Play In-App Billing:</p>
+        <ul>
+            <li>Payments are processed securely by Google Play</li>
+            <li>We do not have access to your payment information</li>
+            <li>We do not store any billing data</li>
+            <li>Donations are consumable products (tips) with no additional features or content</li>
+        </ul>
+
+        <h2>5. Third-Party Services</h2>
+        <p>The App uses the following third-party services:</p>
+        <ul>
+            <li><strong>OpenStreetMap (OSM):</strong> For displaying map tiles. OSM may collect usage data according to their <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank">privacy policy</a>.</li>
+            <li><strong>Google Play Services:</strong> For in-app billing functionality. Google's <a href="https://policies.google.com/privacy" target="_blank">privacy policy</a> applies.</li>
+        </ul>
+
+        <h2>6. Data Security</h2>
+        <p>Since we do not collect or transmit user data, there is no risk of data breaches related to our servers. All data remains on your device and is protected by your device's security measures.</p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>The App is not intended for children under 13 years of age. We do not knowingly collect data from children.</p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Updates will be posted on this page with a revised "Last Updated" date.</p>
+
+        <h2>9. Contact</h2>
+        <p>If you have questions about this privacy policy, please contact us via the app's GitHub repository.</p>
+    </div>
+
+    <!-- Traditional Chinese Version -->
+    <div id="content-zh" class="content">
+        <h1>GPS Walker 隱私權政策</h1>
+        <p><strong>最後更新日期：</strong>2026 年 1 月 5 日</p>
+
+        <h2>1. 概述</h2>
+        <p>GPS Walker（以下簡稱「本應用程式」）是一款用於開發和測試的 GPS 位置模擬工具。本隱私權政策說明我們如何處理使用者資料。</p>
+
+        <h2>2. 資料收集</h2>
+        <p><strong>我們不會收集、儲存或傳輸任何個人資料。</strong></p>
+        <p>本應用程式僅為功能需求存取以下裝置權限：</p>
+        <ul>
+            <li><strong>位置權限 (ACCESS_FINE_LOCATION、ACCESS_COARSE_LOCATION)：</strong>用於在地圖上顯示您的真實裝置位置並模擬 GPS 位置。</li>
+            <li><strong>模擬位置權限 (ACCESS_MOCK_LOCATION)：</strong>用於向其他應用程式提供模擬的 GPS 座標（需在裝置上啟用開發人員模式）。</li>
+            <li><strong>前景服務權限：</strong>用於在背景持續執行 GPS 模擬。</li>
+            <li><strong>帳單權限：</strong>用於透過 Google Play 帳單提供可選的應用程式內捐贈功能。</li>
+        </ul>
+
+        <h2>3. 資料使用</h2>
+        <p>所有位置資料僅在您的裝置上本地處理：</p>
+        <ul>
+            <li>真實 GPS 位置顯示在地圖上作為參考</li>
+            <li>模擬的 GPS 座標提供給 Android 系統的模擬位置提供者</li>
+            <li>書籤位置儲存在應用程式的私有儲存空間中</li>
+            <li><strong>不會將任何資料上傳至任何伺服器或第三方</strong></li>
+        </ul>
+
+        <h2>4. Google Play 帳單</h2>
+        <p>本應用程式透過 Google Play 應用程式內帳單提供可選的捐贈選項：</p>
+        <ul>
+            <li>付款由 Google Play 安全處理</li>
+            <li>我們無法存取您的付款資訊</li>
+            <li>我們不儲存任何帳單資料</li>
+            <li>捐贈為消耗性產品（小費），不附帶任何額外功能或內容</li>
+        </ul>
+
+        <h2>5. 第三方服務</h2>
+        <p>本應用程式使用以下第三方服務：</p>
+        <ul>
+            <li><strong>OpenStreetMap (OSM)：</strong>用於顯示地圖圖磚。OSM 可能根據其<a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank">隱私權政策</a>收集使用資料。</li>
+            <li><strong>Google Play 服務：</strong>用於應用程式內帳單功能。Google 的<a href="https://policies.google.com/privacy" target="_blank">隱私權政策</a>適用。</li>
+        </ul>
+
+        <h2>6. 資料安全</h2>
+        <p>由於我們不收集或傳輸使用者資料，因此不存在與我們伺服器相關的資料外洩風險。所有資料都保留在您的裝置上，並受到您裝置安全措施的保護。</p>
+
+        <h2>7. 兒童隱私</h2>
+        <p>本應用程式不適用於 13 歲以下的兒童。我們不會故意收集兒童的資料。</p>
+
+        <h2>8. 政策變更</h2>
+        <p>我們可能會不時更新本隱私權政策。更新將發布在本頁面上，並更新「最後更新日期」。</p>
+
+        <h2>9. 聯絡方式</h2>
+        <p>如果您對本隱私權政策有任何疑問，請透過應用程式的 GitHub 儲存庫與我們聯絡。</p>
+    </div>
+
+    <script>
+        function showLanguage(lang) {
+            // Hide all content
+            document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.language-toggle button').forEach(el => el.classList.remove('active'));
+
+            // Show selected language
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>
